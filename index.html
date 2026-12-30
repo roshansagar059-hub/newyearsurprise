@@ -1,6 +1,46 @@
-<!DOCTYPE html<html>
-<div id="gift box">।
-  <button onclick="startSurprise()"</button>
-  <div class="balloon">🎈</div>।
-  <div class="balloon">🎈 2027</div>।
-  
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>New Year Surprise</title>
+<style>
+  body {
+    font-family: sans-serif;
+    text-align: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+  }
+  #gift-box {
+    margin-top: 50px;
+  }
+  #surprise {
+    display: none;
+    margin-top: 20px;
+  }
+  .balloon {
+    display: inline-block;
+    font-size: 30px;
+    margin: 10px;
+  }
+</style>
+</head>
+<body>
+
+  <div id="gift-box">
+    <p>रात को थोड़ा आसान बना देती है... नया साल तुम्हें तुम्हारी उस गहराई और खूबसूरती से मिलाए, जिसकी वजह से तुम सबके लिए इतनी खास हो। </p>
+    <button onclick="startSurprise()">गिफ्ट खोलें</button>
+  </div>
+
+  <div id="surprise">
+    <div class="balloon">🎈</div>
+    <div>2027</div>
+  </div>
+
+  <script>
+    function startSurprise() {
+      document.getElementById('gift-box').style.display = 'none';
+      document.getElementById('surprise').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
